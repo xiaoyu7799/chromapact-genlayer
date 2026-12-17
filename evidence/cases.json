@@ -1,0 +1,13 @@
+{
+  "browser": [
+    "0xc14279b613f1c71336b227d5105c10fab981bbc276d28eab63c5f2c380b1169e",
+    "0xcada88cff3d6d2523a73404a56bdef3254de4a555eb73d6f69507a4f02f8f1f6",
+    "0x58ea752120a9dceeaff97c7b3ba22cd25910560a04cf69d549f5e40b7f11821f"
+  ],
+  "rejection": "0xb8cff2b5149646d9df84ca570ba81034060e9ead7e3b037cb6055f5a18692390",
+  "reason": "NOT_ACTIVE",
+  "keys": [
+    "1",
+    "2"
+  ]
+}

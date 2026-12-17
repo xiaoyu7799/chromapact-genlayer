@@ -1,0 +1,30 @@
+[
+  {
+    "fg.default": "#1F2328",
+    "fg.muted": "#656d76",
+    "fg.onEmphasis": "#ffffff",
+    "accent.fg": "#0969da",
+    "success.fg": "#1a7f37",
+    "danger.fg": "#d1242f",
+    "attention.fg": "#9a6700",
+    "canvas.default": "#ffffff",
+    "canvas.inset": "#f6f8fa",
+    "accent.emphasis": "#0969da",
+    "danger.emphasis": "#cf222e",
+    "success.emphasis": "#1f883d"
+  },
+  {
+    "fg.default": "#e6edf3",
+    "fg.muted": "#848d97",
+    "fg.onEmphasis": "#ffffff",
+    "accent.fg": "#2f81f7",
+    "success.fg": "#3fb950",
+    "danger.fg": "#f85149",
+    "attention.fg": "#d29922",
+    "canvas.default": "#0d1117",
+    "canvas.inset": "#010409",
+    "accent.emphasis": "#1f6feb",
+    "danger.emphasis": "#da3633",
+    "success.emphasis": "#238636"
+  }
+]

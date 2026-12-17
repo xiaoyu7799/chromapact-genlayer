@@ -1,0 +1,34 @@
+{
+  "address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+  "chainId": 61999,
+  "localSource": "contracts/chromapact.py",
+  "deploymentTransaction": "0x0657bc8a3f966854be9022d8acc38756560baef558050ebb0df06c32d972bc66",
+  "deployedSourceSha256": "543e0683053cce79fe8d97462bb5d79850554b335ba9d4d63fa23937ce1712ab",
+  "localSourceSha256": "543e0683053cce79fe8d97462bb5d79850554b335ba9d4d63fa23937ce1712ab",
+  "sourceMatches": true,
+  "sdkDeclaration": "# { \"Depends\": \"py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6\" }",
+  "command": "genvm-lint check <byte-for-byte deployed source> --json",
+  "tool": "genvm-lint, version 0.11.0",
+  "exitCode": 0,
+  "output": {
+    "ok": true,
+    "lint": {
+      "ok": true,
+      "passed": 3
+    },
+    "validate": {
+      "ok": true,
+      "contract": "ChromaPact",
+      "methods": 5,
+      "view_methods": 3,
+      "write_methods": 2,
+      "ctor_params": 0,
+      "warnings": [
+        {
+          "code": "I200",
+          "msg": "py-genlayer: a newer runner is available (1zr6nqk597d97kg0dyxg0shhrykx5v02zjgnyrajapy4wlqvfvwh). See https://github.com/genlayerlabs/genvm/releases for changes."
+        }
+      ]
+    }
+  }
+}

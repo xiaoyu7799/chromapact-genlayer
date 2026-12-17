@@ -1,0 +1,274 @@
+{
+  "deployment": {
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "sdk": "genlayer-js@2.2.0",
+    "address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+    "transaction": "0x0657bc8a3f966854be9022d8acc38756560baef558050ebb0df06c32d972bc66",
+    "sourceSha256": "543e0683053cce79fe8d97462bb5d79850554b335ba9d4d63fa23937ce1712ab",
+    "source": "contracts/chromapact.py"
+  },
+  "sourceMatches": true,
+  "receipts": [
+    {
+      "hash": "0x0657bc8a3f966854be9022d8acc38756560baef558050ebb0df06c32d972bc66",
+      "from_address": "0x6B1b1EfCE945aCdc835B412e2e31d470e76A9eF3",
+      "to_address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-17T15:26:14.383692+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+          "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+          "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+          "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+          "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          }
+        ]
+      },
+      "call": "{}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": []
+    },
+    {
+      "hash": "0xc14279b613f1c71336b227d5105c10fab981bbc276d28eab63c5f2c380b1169e",
+      "from_address": "0x1E085dbB7E1b3b13590F44dFe0346591aef163bA",
+      "to_address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-17T15:28:31.558753+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+          "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+          "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+          "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"1\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"1\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"issue\"\"args\":[\"fg.default\",\"canvas.default\",45000,]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    },
+    {
+      "hash": "0xcada88cff3d6d2523a73404a56bdef3254de4a555eb73d6f69507a4f02f8f1f6",
+      "from_address": "0x1E085dbB7E1b3b13590F44dFe0346591aef163bA",
+      "to_address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-17T15:29:11.682475+00:00",
+      "nonce": 1,
+      "consensus_data": {
+        "votes": {
+          "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+          "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+          "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+          "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+          "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"1\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"1\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"recheck\"\"args\":[\"1\",]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    },
+    {
+      "hash": "0x58ea752120a9dceeaff97c7b3ba22cd25910560a04cf69d549f5e40b7f11821f",
+      "from_address": "0x1E085dbB7E1b3b13590F44dFe0346591aef163bA",
+      "to_address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-17T15:29:52.507353+00:00",
+      "nonce": 2,
+      "consensus_data": {
+        "votes": {
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+          "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+          "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+          "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "\"2\""
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "\"2\""
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"issue\"\"args\":[\"fg.onEmphasis\",\"canvas.default\",45000,]}",
+      "execution": "SUCCESS",
+      "equivalenceOutputs": [
+        "0"
+      ]
+    },
+    {
+      "hash": "0xb8cff2b5149646d9df84ca570ba81034060e9ead7e3b037cb6055f5a18692390",
+      "from_address": "0xE046cD54E9dd659E099D75e7a64787b01693040F",
+      "to_address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_ERROR",
+      "created_at": "2026-12-17T15:30:36.500557+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+          "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+          "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+          "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "ERROR",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "contract_error",
+              "payload": "exit_code 1"
+            }
+          },
+          {
+            "execution_result": "ERROR",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "contract_error",
+              "payload": "exit_code 1"
+            }
+          }
+        ]
+      },
+      "call": "{\"\":\"recheck\"\"args\":[\"2\",]}",
+      "execution": "ERROR",
+      "error": "NOT_ACTIVE",
+      "equivalenceOutputs": []
+    }
+  ],
+  "states": [
+    {
+      "checkedBy": "0x1e085dbb7e1b3b13590f44dfe0346591aef163ba",
+      "checks": 1,
+      "ink": "fg.default",
+      "issuer": "0x1e085dbb7e1b3b13590f44dfe0346591aef163ba",
+      "minimum": 45000,
+      "paper": "canvas.default",
+      "samples": [
+        {
+          "ink": "#1f2328",
+          "mode": "light",
+          "paper": "#ffffff",
+          "ratio": 157976
+        },
+        {
+          "ink": "#e6edf3",
+          "mode": "dark",
+          "paper": "#0d1117",
+          "ratio": 160160
+        }
+      ],
+      "status": "ISSUED"
+    },
+    {
+      "ink": "fg.onEmphasis",
+      "issuer": "0x1e085dbb7e1b3b13590f44dfe0346591aef163ba",
+      "minimum": 45000,
+      "paper": "canvas.default",
+      "samples": [
+        {
+          "ink": "#ffffff",
+          "mode": "light",
+          "paper": "#ffffff",
+          "ratio": 10000
+        },
+        {
+          "ink": "#ffffff",
+          "mode": "dark",
+          "paper": "#0d1117",
+          "ratio": 189246
+        }
+      ],
+      "status": "HELD"
+    }
+  ]
+}

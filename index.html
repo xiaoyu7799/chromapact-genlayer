@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>ChromaPact — Dual theme lab</title>
+  <header>
+    <strong>◒ ChromaPact</strong><a id="contract" target="_blank">61999 ↗</a
+    ><button id="wallet">Connect wallet</button>
+  </header>
+  <main>
+    <aside>
+      <small>01　 /　 PRIMER · LATEST</small>
+      <h1>Contrast <br />lab<span>.</span></h1>
+      <label>Foreground<select id="ink"></select></label
+      ><label>Surface<select id="paper"></select></label
+      ><label
+        >Minimum contrast<select id="min">
+          <option value="45000">AA　4.5 : 1</option>
+          <option value="70000">AAA　7 : 1</option>
+        </select></label
+      >
+      <button id="issue">Check both modes ↗</button>
+      <p id="status" role="status">
+        Validators fetch both palettes. Only passing pairs unlock CSS.
+      </p>
+      <button id="resume" hidden>Resume</button>
+    </aside>
+    <section>
+      <nav>
+        <small id="edition">LOCAL PREVIEW</small
+        ><button id="recent">Latest receipt ↗</button>
+      </nav>
+      <div id="proof"></div>
+      <div id="actions" hidden>
+        <button id="check">Recheck drift</button>
+        <button id="download">↓ Export CSS</button>
+      </div>
+      <p id="reason"></p>
+      <p>
+        <a href="?receipt=1">Issued #1 ↗</a>　<a href="?receipt=2">Held #2 ↗</a>
+      </p>
+      <details>
+        <summary>How it works</summary>
+        Preview uses a cached subset. On issue, GenLayer validators
+        independently read Primer light and dark tokens via jsDelivr. Both must
+        meet the floor before rounding. Recheck before shipping. Changed values
+        retire the receipt. Existing downloads stay unchanged.
+      </details>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</html>

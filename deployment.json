@@ -1,0 +1,9 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.2.0",
+  "address": "0x6e36715E9A3402Ea0f8b93D018Ec203D14f3D96f",
+  "transaction": "0x0657bc8a3f966854be9022d8acc38756560baef558050ebb0df06c32d972bc66",
+  "sourceSha256": "543e0683053cce79fe8d97462bb5d79850554b335ba9d4d63fa23937ce1712ab",
+  "source": "contracts/chromapact.py"
+}
